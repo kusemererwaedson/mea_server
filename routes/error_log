@@ -1,0 +1,12 @@
+[09-Apr-2026 07:59:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/nitaaiks/server.meaminerals.com/routes/api.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/nitaaiks/server.meaminerals.com/routes/api.php on line 18
+[09-Apr-2026 07:59:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/nitaaiks/server.meaminerals.com/routes/web.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/nitaaiks/server.meaminerals.com/routes/web.php on line 5
+[09-Apr-2026 07:59:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Artisan" not found in /home/nitaaiks/server.meaminerals.com/routes/console.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/nitaaiks/server.meaminerals.com/routes/console.php on line 6
